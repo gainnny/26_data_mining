@@ -1,0 +1,11 @@
+﻿drug_a,drug_b,ChEMBL_overlap_revised,ChEMBL_overlap_prior_detail,STRING_overlap_revised,STRING_overlap_prior_detail,operational_nodes_revised,operational_nodes_prior_detail,all_three_dimensions_match
+Diazepam,Phencyclidine (PCP),5,5,30,30,6,6,True
+Diazepam,Haloperidol,18,18,57,57,6,6,True
+Diazepam,Fluoxetine,12,12,47,47,6,6,True
+Diazepam,Ketamine,16,16,55,55,6,6,True
+Phencyclidine (PCP),Haloperidol,7,7,40,40,6,6,True
+Phencyclidine (PCP),Fluoxetine,5,5,29,29,6,6,True
+Phencyclidine (PCP),Ketamine,12,12,39,39,6,6,True
+Haloperidol,Fluoxetine,13,13,47,47,6,6,True
+Haloperidol,Ketamine,18,18,65,65,6,6,True
+Fluoxetine,Ketamine,12,12,46,46,6,6,True

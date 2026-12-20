@@ -1,0 +1,10 @@
+﻿database,evidence_type,source_row_or_query_count,diagram_link,interpretation_limit
+PubChem,chemical identity/CID resolution,323,chemical identity lookup → compound key,CID query universe; not every source row is a unique structure
+ChEMBL,experimental drug-target activity,2522,drug/CID → assay activity → target,activity rows require assay context; not a STRING PPI
+STRING,protein-protein functional association,9011,target/protein → PPI/network → operational mapping,not direct drug binding
+iLINCS,drug perturbation gene expression,352,drug perturbation → expression-associated gene,not combination response or signed interaction by itself
+BindingDB,experimental affinity records/cache,33,query cache → candidate affinity record,"323 cache envelopes; 33 affinity subrecords; 5 local structure matches (2 Diazepam rat, 3 Haloperidol human); external verification limited to Haloperidol alpha-2B human Ki 480 nM; target accession/assay context missing; no core claims."
+CTD,curated and inferred chemical-disease/gene association,276,chemical ↔ disease/gene association,direct/inference split; not AOP causality
+ClinicalTrials.gov,trial registration/search result,583,drug/condition query → registration,rows != unique NCT; registration != efficacy
+ClinPGx,clinical pharmacogenomic annotation,11,drug/gene annotation query → annotation/no-match,annotation not patient genotype
+AOP-Wiki,MIE/KE/KER/AO structure,40,event relationship → structural path,path reachability not compound-specific causality

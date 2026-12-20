@@ -1,0 +1,19 @@
+﻿scope,measure,value,unit,definition
+OVERALL,ClinicalTrials query-result rows,583,rows,stored rows across search terms; not unique studies
+OVERALL,Valid unique NCT IDs,566,NCT IDs,unique IDs matching NCT followed by eight digits
+OVERALL,Distinct drug-NCT pairs,568,pairs,one ID may pair with multiple queried drugs
+OVERALL,Repeated rows within drug-NCT pairs,15,extra rows,search-result duplicates retained in source table
+OVERALL,CTD association rows,276,rows,disease association rows; not toxicological causality
+OVERALL,CTD direct evidence text,33,rows,nonempty curated/direct evidence field
+OVERALL,CTD inference-gene rows,243,rows,nonempty inference_gene_symbols field
+OVERALL,CTD therapeutic direct-text rows,20,rows,direct_evidence text contains therapeutic
+OVERALL,CTD marker/mechanism direct-text rows,13,rows,direct_evidence text contains marker or mechanism
+OVERALL,NCT linked to multiple drug labels,1,NCT IDs,NCT02374567 is linked to three drug labels; this yields two extra drug-NCT pairs beyond unique NCT count
+Diazepam,Stored query rows,5,rows,drug-labelled matching result rows
+Diazepam,Unique NCT,4,NCT IDs,deduplicated within drug
+Fluoxetine,Stored query rows,129,rows,drug-labelled matching result rows
+Fluoxetine,Unique NCT,125,NCT IDs,deduplicated within drug
+Haloperidol,Stored query rows,57,rows,drug-labelled matching result rows
+Haloperidol,Unique NCT,55,NCT IDs,deduplicated within drug
+Ketamine,Stored query rows,392,rows,drug-labelled matching result rows
+Ketamine,Unique NCT,384,NCT IDs,deduplicated within drug

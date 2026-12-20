@@ -1,0 +1,16 @@
+AOP_ID,KER_ID,Upstream_event,Downstream_event,Evidence_tier,First_breakpoint_in_all_tier_paths
+12,208,Neuroinflammation,"N/A, Neurodegeneration",Low,False
+12,213,"Inhibition, NMDARs","Decreased, Calcium influx",Moderate,True
+12,347,"Decreased, Calcium influx",Reduced levels of BDNF,Low,False
+12,353,Reduced levels of BDNF,"Increase, Cell injury/death",Low,False
+12,365,"Increase, Cell injury/death",Neuroinflammation,Moderate,False
+13,213,"Inhibition, NMDARs","Decreased, Calcium influx",Moderate,True
+13,347,"Decreased, Calcium influx",Reduced levels of BDNF,Low,False
+13,358,Decrease of synaptogenesis,Decrease of neuronal network function,Low,False
+13,359,Decrease of neuronal network function,"Impairment, Learning and memory",Low,False
+17,1688,"Increase, Cell injury/death",Decrease of neuronal network function,Moderate,False
+17,1765,"Binding, Thiol/seleno-proteins involved in protection against oxidative stress",Decreased protection against oxidative stress,Moderate,True
+48,361,"Overactivation, NMDARs","Increased, Intracellular Calcium overload",Moderate,True
+48,363,"Increase, Mitochondrial dysfunction","Increase, Cell injury/death",Moderate,False
+48,634,"Decreased, Neuronal network function in adult brain","Impairment, Learning and memory",Moderate,False
+48,647,"N/A, Neurodegeneration","Decreased, Neuronal network function in adult brain",Low,False

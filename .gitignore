@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.tmp
+# Large raw data and dumps
+data/raw/*
+!data/raw/INCB_PubChem_대조표.xlsx
+*.dump
+*.jsonl
+*.ndjson

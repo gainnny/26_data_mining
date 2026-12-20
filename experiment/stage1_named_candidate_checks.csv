@@ -1,0 +1,23 @@
+﻿requested_name,inventory_name,drug_group,pubchem_cid,screened,candidate_rank,primary_core_nodes
+2-fluorodeschloroketamine,2-fluorodeschloroketamine 6,INCB_Controlled,13771618,True,87,0
+Methamphetamine,NOT PRESENT,,,False,,0
+MDMA,MDMA,INCB_Controlled,1615,True,29,1
+MDMA,"methylone, beta-keto-MDMA",INCB_Controlled,45789647,True,269,0
+Cocaine,COCAINE,INCB_Controlled,446220,True,26,1
+PCP / Phencyclidine,3-Methoxy phencyclidine,INCB_Controlled,11778080,True,92,0
+PCP / Phencyclidine,PHENCYCLIDINE,INCB_Controlled,6468,True,12,3
+Morphine,BENZYLMORPHINE,INCB_Controlled,5362507,True,135,0
+Morphine,DESOMORPHINE,INCB_Controlled,5362456,True,191,0
+Morphine,DIHYDROMORPHINE,INCB_Controlled,5359421,True,198,0
+Morphine,METHYLDIHYDROMORPHINE,INCB_Controlled,5464303,True,268,0
+Morphine,MORPHINE,INCB_Controlled,5288826,True,33,1
+Morphine,MORPHINE-N-OXIDE,INCB_Controlled,5362459,True,276,0
+Morphine,NICOMORPHINE,INCB_Controlled,5362460,True,296,0
+Morphine,NORMORPHINE,INCB_Controlled,5462508,True,300,0
+Morphine,ETHYLMORPHINE,INCB_Controlled,5359271,True,215,0
+Morphine,DESOMORPHINE,INCB_Controlled,5362456,True,191,0
+Diazepam,DIAZEPAM,INCB_Controlled,3016,True,3,5
+Diazepam,"diclazepam, chlorodiazepam",INCB_Controlled,76168,True,194,0
+Diazepam,FLUDIAZEPAM,INCB_Controlled,3369,True,232,0
+Ketamine,2-fluorodeschloroketamine 6,INCB_Controlled,13771618,True,87,0
+Ketamine,Ketamine,Clinical_Comparator,3821,True,,0

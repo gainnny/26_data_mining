@@ -1,0 +1,13 @@
+﻿aop_id,evidence_tier,KER_count,basis
+12,High,2,Rows in current data/aop_kers.csv; no deduplication; exact weight_of_evidence field
+12,Moderate,3,Rows in current data/aop_kers.csv; no deduplication; exact weight_of_evidence field
+12,Low,3,Rows in current data/aop_kers.csv; no deduplication; exact weight_of_evidence field
+13,High,2,Rows in current data/aop_kers.csv; no deduplication; exact weight_of_evidence field
+13,Moderate,1,Rows in current data/aop_kers.csv; no deduplication; exact weight_of_evidence field
+13,Low,8,Rows in current data/aop_kers.csv; no deduplication; exact weight_of_evidence field
+17,High,4,Rows in current data/aop_kers.csv; no deduplication; exact weight_of_evidence field
+17,Moderate,6,Rows in current data/aop_kers.csv; no deduplication; exact weight_of_evidence field
+17,Low,1,Rows in current data/aop_kers.csv; no deduplication; exact weight_of_evidence field
+48,High,2,Rows in current data/aop_kers.csv; no deduplication; exact weight_of_evidence field
+48,Moderate,6,Rows in current data/aop_kers.csv; no deduplication; exact weight_of_evidence field
+48,Low,2,Rows in current data/aop_kers.csv; no deduplication; exact weight_of_evidence field

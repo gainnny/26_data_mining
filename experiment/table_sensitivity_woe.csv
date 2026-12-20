@@ -1,0 +1,29 @@
+record_type,aop_id,aop_title,evidence_tier,ker_count,mie_count,ao341_reachable,path_count_mie_to_ao341,shared_key_events_on_any_path,shared_key_event_count,example_paths,interpretation,drug_a,drug_b,shared_AO341_pathway_nodes,nodes,rank_score,rank
+AOP_path,12,Binding of antagonist to NMDARs can lead to neuroinflammation and neurodegeneration,All evidence,8.0,1.0,True,1.0,381,1.0,"Binding of antagonist, NMDA receptors -> Inhibition, NMDARs -> Decreased, Calcium influx -> 381 -> Increase, Cell injury/death -> Neuroinflammation -> N/A, Neurodegeneration -> 341","Filtered directed KER graph; structural reachability, not causal probability",,,,,,
+AOP_path,12,Binding of antagonist to NMDARs can lead to neuroinflammation and neurodegeneration,High only,2.0,1.0,False,0.0,,0.0,,"Filtered directed KER graph; structural reachability, not causal probability",,,,,,
+AOP_path,13,Binding of antagonist to NMDARs impairs cognition,All evidence,11.0,1.0,True,3.0,381|385|386,3.0,"Binding of antagonist, NMDA receptors -> Inhibition, NMDARs -> Decreased, Calcium influx -> 381 -> Aberrant, Dendritic morphology -> 385 -> 386 -> 341 || Binding of antagonist, NMDA receptors -> Inhibition, NMDARs -> Decreased, Calcium influx -> 381 -> Reduced, Presynaptic release of glutamate -> 385 -> 386 -> 341 || Binding of antagonist, NMDA receptors -> Inhibition, NMDARs -> Decreased, Calcium influx -> 381 -> Increase, Cell injury/death -> 385 -> 386 -> 341","Filtered directed KER graph; structural reachability, not causal probability",,,,,,
+AOP_path,13,Binding of antagonist to NMDARs impairs cognition,High only,2.0,1.0,False,0.0,,0.0,,"Filtered directed KER graph; structural reachability, not causal probability",,,,,,
+AOP_path,17,Oxidative stress and Developmental impairment in learning and memory,All evidence,11.0,1.0,True,2.0,386,1.0,"Binding, Thiol/seleno-proteins involved in protection against oxidative stress -> Decreased protection against oxidative stress -> Increase, Oxidative Stress -> Glutamate dyshomeostasis -> Increase, Cell injury/death -> 386 -> 341 || Binding, Thiol/seleno-proteins involved in protection against oxidative stress -> Decreased protection against oxidative stress -> Increase, Oxidative Stress -> Increase, Cell injury/death -> 386 -> 341","Filtered directed KER graph; structural reachability, not causal probability",,,,,,
+AOP_path,17,Oxidative stress and Developmental impairment in learning and memory,High only,4.0,1.0,False,0.0,,0.0,,"Filtered directed KER graph; structural reachability, not causal probability",,,,,,
+AOP_path,48,ionotropic glutamatergic receptors and cognition,All evidence,10.0,1.0,True,2.0,,0.0,"Binding of agonist, Ionotropic glutamate receptors -> Overactivation, NMDARs -> Increased, Intracellular Calcium overload -> Increase, Mitochondrial dysfunction -> Increase, Cell injury/death -> N/A, Neurodegeneration -> Decreased, Neuronal network function in adult brain -> 341 || Binding of agonist, Ionotropic glutamate receptors -> Overactivation, NMDARs -> Increased, Intracellular Calcium overload -> Increase, Mitochondrial dysfunction -> Increase, Cell injury/death -> Neuroinflammation -> N/A, Neurodegeneration -> Decreased, Neuronal network function in adult brain -> 341","Filtered directed KER graph; structural reachability, not causal probability",,,,,,
+AOP_path,48,ionotropic glutamatergic receptors and cognition,High only,2.0,1.0,False,0.0,,0.0,,"Filtered directed KER graph; structural reachability, not causal probability",,,,,,
+Pair_rank,,,All evidence,,,,,,,,,Diazepam,Phencyclidine (PCP),3.0,KE381_BDNF|KE385_SYNAPTOGENESIS|KE386_NEURONAL_NETWORK,3.0,1
+Pair_rank,,,High only,,,,,,,,,Diazepam,Phencyclidine (PCP),0.0,,0.0,1
+Pair_rank,,,All evidence,,,,,,,,,Diazepam,Haloperidol,3.0,KE381_BDNF|KE385_SYNAPTOGENESIS|KE386_NEURONAL_NETWORK,3.0,1
+Pair_rank,,,High only,,,,,,,,,Diazepam,Haloperidol,0.0,,0.0,1
+Pair_rank,,,All evidence,,,,,,,,,Diazepam,Fluoxetine,3.0,KE381_BDNF|KE385_SYNAPTOGENESIS|KE386_NEURONAL_NETWORK,3.0,1
+Pair_rank,,,High only,,,,,,,,,Diazepam,Fluoxetine,0.0,,0.0,1
+Pair_rank,,,All evidence,,,,,,,,,Diazepam,Ketamine,3.0,KE381_BDNF|KE385_SYNAPTOGENESIS|KE386_NEURONAL_NETWORK,3.0,1
+Pair_rank,,,High only,,,,,,,,,Diazepam,Ketamine,0.0,,0.0,1
+Pair_rank,,,All evidence,,,,,,,,,Phencyclidine (PCP),Haloperidol,3.0,KE381_BDNF|KE385_SYNAPTOGENESIS|KE386_NEURONAL_NETWORK,3.0,1
+Pair_rank,,,High only,,,,,,,,,Phencyclidine (PCP),Haloperidol,0.0,,0.0,1
+Pair_rank,,,All evidence,,,,,,,,,Phencyclidine (PCP),Fluoxetine,3.0,KE381_BDNF|KE385_SYNAPTOGENESIS|KE386_NEURONAL_NETWORK,3.0,1
+Pair_rank,,,High only,,,,,,,,,Phencyclidine (PCP),Fluoxetine,0.0,,0.0,1
+Pair_rank,,,All evidence,,,,,,,,,Phencyclidine (PCP),Ketamine,3.0,KE381_BDNF|KE385_SYNAPTOGENESIS|KE386_NEURONAL_NETWORK,3.0,1
+Pair_rank,,,High only,,,,,,,,,Phencyclidine (PCP),Ketamine,0.0,,0.0,1
+Pair_rank,,,All evidence,,,,,,,,,Haloperidol,Fluoxetine,3.0,KE381_BDNF|KE385_SYNAPTOGENESIS|KE386_NEURONAL_NETWORK,3.0,1
+Pair_rank,,,High only,,,,,,,,,Haloperidol,Fluoxetine,0.0,,0.0,1
+Pair_rank,,,All evidence,,,,,,,,,Haloperidol,Ketamine,3.0,KE381_BDNF|KE385_SYNAPTOGENESIS|KE386_NEURONAL_NETWORK,3.0,1
+Pair_rank,,,High only,,,,,,,,,Haloperidol,Ketamine,0.0,,0.0,1
+Pair_rank,,,All evidence,,,,,,,,,Fluoxetine,Ketamine,3.0,KE381_BDNF|KE385_SYNAPTOGENESIS|KE386_NEURONAL_NETWORK,3.0,1
+Pair_rank,,,High only,,,,,,,,,Fluoxetine,Ketamine,0.0,,0.0,1

@@ -1,0 +1,17 @@
+﻿measure,value,unit,rule
+ClinicalTrials query-result rows,583,rows,Rows with claim_type beginning ClinicalTrials in table_bonus_psychiatric.csv
+Missing NCT identifier,0,rows,Blank trial_nct_id
+Malformed nonblank NCT identifier,0,rows,Nonblank value failing ^NCT\d{8}$
+Valid unique NCT IDs,566,NCT IDs,Exact identifier deduplication after NCT format check
+Valid distinct drug-NCT pairs,568,drug-NCT pairs,Deduplicate exact drug and NCT pair
+Rows repeated within drug-NCT,15,extra rows,Row count minus distinct drug-NCT pairs
+NCTs linked to multiple drugs,1,NCT IDs,Count NCT IDs with >1 distinct drug label
+Additional drug-NCT links beyond unique NCTs,2,links,Distinct drug-NCT pairs minus unique NCT IDs
+Diazepam valid trial rows,5,rows,Rows in stored query table
+Diazepam unique NCTs,4,NCT IDs,Exact NCT deduplication within drug
+Fluoxetine valid trial rows,129,rows,Rows in stored query table
+Fluoxetine unique NCTs,125,NCT IDs,Exact NCT deduplication within drug
+Haloperidol valid trial rows,57,rows,Rows in stored query table
+Haloperidol unique NCTs,55,NCT IDs,Exact NCT deduplication within drug
+Ketamine valid trial rows,392,rows,Rows in stored query table
+Ketamine unique NCTs,384,NCT IDs,Exact NCT deduplication within drug

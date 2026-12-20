@@ -1,0 +1,10 @@
+﻿query_type,query_value,endpoint,http_status,result_count,matched_object_id,pubchem_cids,alt_name_match,canonical_record_aliases,retrieved_at
+chemical_name,PCP,https://api.clinpgx.org/v1/data/chemical?name=PCP&view=max,404,0,,,,,2026-12-18T15:42:18+09:00
+chemical_name,phencyclidine,https://api.clinpgx.org/v1/data/chemical?name=phencyclidine&view=max,200,1,PA128406980,6468,,1-(1-Phenylcyclohexyl)piperidine|1-(1-Phenylcyclohexyl)piperidine hydrochloride|Angel dust|Busy bee|CJS|Cadillac|DOA|DUST|Elephant tranquilizer|Fenciclidina [inn-spanish]|Magic mist|PCP|Phencyclidine hydrochloride|Phencyclidinum [inn-latin]|Phenylcyclidine hydrochloride|Rocket fuel|Sernyl|Sernylan|Stardust|Supergrass|Surfer|TIC|Trank|Tranks|Whack|Zombie dust,2026-12-18T15:42:18+09:00
+chemical_name,1-(1-phenylcyclohexyl)piperidine,https://api.clinpgx.org/v1/data/chemical?name=1-%281-phenylcyclohexyl%29piperidine&view=max,404,0,,,,,2026-12-18T15:42:18+09:00
+clinicalAnnotation,relatedChemicals.name=PCP,https://api.clinpgx.org/v1/data/clinicalAnnotation?relatedChemicals.name=PCP&view=max,404,0,,,,,2026-12-18T15:42:18+09:00
+clinicalAnnotation,relatedChemicals.name=phencyclidine,https://api.clinpgx.org/v1/data/clinicalAnnotation?relatedChemicals.name=phencyclidine&view=max,404,0,,,,,2026-12-18T15:42:18+09:00
+clinicalAnnotation,relatedChemicals.name=1-(1-phenylcyclohexyl)piperidine,https://api.clinpgx.org/v1/data/clinicalAnnotation?relatedChemicals.name=1-%281-phenylcyclohexyl%29piperidine&view=max,404,0,,,,,2026-12-18T15:42:18+09:00
+guidelineAnnotation,relatedChemicals.name=PCP,https://api.clinpgx.org/v1/data/guidelineAnnotation?relatedChemicals.name=PCP&view=max,404,0,,,,,2026-12-18T15:42:18+09:00
+guidelineAnnotation,relatedChemicals.name=phencyclidine,https://api.clinpgx.org/v1/data/guidelineAnnotation?relatedChemicals.name=phencyclidine&view=max,404,0,,,,,2026-12-18T15:42:18+09:00
+guidelineAnnotation,relatedChemicals.name=1-(1-phenylcyclohexyl)piperidine,https://api.clinpgx.org/v1/data/guidelineAnnotation?relatedChemicals.name=1-%281-phenylcyclohexyl%29piperidine&view=max,404,0,,,,,2026-12-18T15:42:18+09:00

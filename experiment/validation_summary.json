@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "generated_by": "experiment/build_validation_summary.py",
+  "source_file": {
+    "path": "experiment/revised/bindingdb_rest_responses_revised.jsonl",
+    "bytes": 14918,
+    "data_rows": 23,
+    "format": "JSON Lines; one response envelope per nonblank line",
+    "sha256": "946ea636de50dfb63d546a2196bd4db98ac0c46a5dfddd1b3762f2f1b138879a",
+    "top_level_fields": [
+      "cache_key",
+      "error",
+      "http_status",
+      "query_smiles",
+      "response"
+    ],
+    "nested_affinity_fields": [
+      "bdb.affinity",
+      "bdb.affinity_type",
+      "bdb.inhibitor",
+      "bdb.monomerid",
+      "bdb.smiles",
+      "bdb.species",
+      "bdb.target"
+    ]
+  },
+  "legacy_cache_not_used_for_current_report": {
+    "path": "experiment/parsed/bindingdb_cache.jsonl",
+    "bytes": 71384,
+    "data_rows": 323,
+    "sha256": "74bdab2ae1854a1b4486a10fd4409d455bcfa1ec11bdf55857c13199ef00daae",
+    "payload_present_rows": 323,
+    "affinity_subrecords": 33,
+    "purpose": "Input to experiment/audit/reconcile_unresolved.py historical cache-field audit; the current report's 23-response/33-subrecord check uses the revised response file above."
+  },
+  "bindingdb_validation": {
+    "response_envelopes": 23,
+    "unique_cache_keys": 23,
+    "http_status_counts": {
+      "200": 23
+    },
+    "error_response_rows": 0,
+    "payload_present_rows": 23,
+    "affinity_subrecords": 33,
+    "target_accession_present_subrecords": 0,
+    "target_accession_missing_subrecords": 33,
+    "assay_context_present_subrecords": 0,
+    "assay_context_missing_subrecords": 33
+  },
+  "calculation_basis": {
+    "responses": "Parse each nonblank JSONL line as one cached response; count literal cache_key and http_status values.",
+    "affinity_subrecords": "Count each object in response.getLindsByUniprotResponse['bdb.affinities']; normalize a single object to one record only if represented as an object.",
+    "missing_fields": "For each affinity subrecord, count bdb.uniprot and bdb.assay as present only when the string value remains nonblank after strip(). No imputation or rounding."
+  }
+}

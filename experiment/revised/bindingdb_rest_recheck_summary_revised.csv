@@ -1,0 +1,9 @@
+﻿measure,value,unit
+Cache affinity subrecords,33,subrecords
+Original cache responses with affinity subrecords,23,responses
+Live exact cached record matches,33,subrecords
+target_accession populated,0,subrecords
+target_accession missing,33,subrecords
+assay_context populated,0,subrecords
+assay_context missing,33,subrecords
+API query errors,0,responses

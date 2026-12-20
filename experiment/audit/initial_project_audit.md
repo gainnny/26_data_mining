@@ -1,0 +1,30 @@
+# Initial project audit (2026-12-11)
+
+## Scope and inventory
+
+The project contains source preparation and AOP collection code under `data/`, Stage 1 screening and Stage 2/3 analysis code and outputs under `experiment/`, four existing figures under `report/figures/`, and two prior audit notes under `report/`. Source files include the INCB/PubChem workbook, compressed CTD chemical-gene interaction and chemical vocabulary files, plus cached BindingDB responses. There is no Git metadata in the project directory, so source history/diffs cannot be used to establish provenance. No saved raw ChEMBL, STRING, iLINCS, ClinicalTrials.gov, or ClinPGx response bundle was found; some outputs preserve source URLs, record IDs, timestamps, and parsed fields, but exact request snapshots/versions are incomplete.
+
+## Pipeline and dependencies
+
+1. `data/prepare_incb.py` reads `data/raw/INCB_PubChem_???.xlsx`, resolves source-missing CID cases only as lookup evidence (does not substitute guessed CIDs), writes `incb_cleaned.csv`, `external_comparators.csv`, `chemical_universe.csv`, and `report/phase1_data_audit.md`. Existing outputs show 420 workbook rows: 373 controlled-substance rows and 47 reference/method rows; 33 controlled rows lack a uniquely established CID. Three clinical comparator compounds are separately added.
+2. `experiment/run_stage1_incb_screening.py` reads cleaned chemical inputs and queries/parses ChEMBL, BindingDB, CTD, iLINCS LIB_5 and STRING. It writes the 11,885-row `evidence_claims.csv` and Stage 1 coverage/ranking outputs. `bindingdb_cache.jsonl` contains 323 query-group responses; it is not itself evidence that valid ligand-target measurements were retained.
+3. `experiment/build_stage2.py` consumes evidence claims plus AOP events/KERs and builds core pair and KER sensitivity tables/figure. The AOP tables contain 37 events, 40 KERs and 4 stressors from AOP IDs 12, 13, 48 and 17.
+4. `experiment/run_phase3.py` uses live CTD, ClinicalTrials.gov and ClinPGx requests and writes bonus psychiatry/PGx tables and figures. Existing psychiatric table has 859 claim rows (276 CTD plus 583 drug-condition trial rows); CTD/trial claims are not direct toxicology outcomes. PGx results are API annotations, not individual genotypes.
+
+## Findings that constrain interpretation
+
+- `evidence_claims.csv` has 11,885 rows: 2,522 ChEMBL, 9,011 STRING and 352 iLINCS. Existing log says BindingDB and CTD contributed no core-node claims. The table?s `line_style` marks all ChEMBL and STRING rows solid, so it does not distinguish direct drug-target activity from protein-protein functional association. This is an important visualization/interpretation defect.
+- Stage 1 has no final BindingDB core-node observations. A response cache exists, but raw valid measurements are not represented in the final claim table; therefore BindingDB cannot be counted as integrated direct evidence from current outputs.
+- The current drug pair table reports six shared operational AOP-mapped nodes for all 10 pairs. These nodes include project screening mappings and STRING-derived links; the number is not a measure of interaction strength or proof of shared causal mechanism. It does not provide true KE-only or direct target overlap.
+- The five compounds have ChEMBL/STRING mapped records, but signed iLINCS direction records are not present for PCP or ketamine, and no combination dose-response data are present for any pair. Bliss excess, synergy, antagonism, and directional agreement are therefore not estimable.
+- AOP event membership differs by AOP. KE 381/385/386 are not shared by all four AOPs; in particular AOP 48 follows an agonist/excitotoxicity route and does not contain these events. Existing sensitivity notes report all-evidence reachability to AO 341 for all four pathways and zero High-only paths; reachability is a graph property, not demonstrated biological causality.
+- AOP KER data preserve numeric relationship IDs, direction, evidence tier and source URL, but the local flat table lacks the detailed evidence citations/biological species/model fields needed to audit every KER?s underlying evidence directly.
+- Existing CTD psychiatric table combines curated direct-evidence text and inference genes in one row schema. The two modalities must be separated during interpretation. Existing trial counts depend on the saved search terms and intervention-name filtering; they count registrations, not treatment efficacy. The table has 583 rows but four queried drugs with trial IDs total 568 distinct drug-NCT pairs, because an NCT can appear in multiple condition searches.
+- ClinPGx table has 11 rows (annotations and explicit no-match rows). It does not analyze an individual?s genotype. PCP API lookup returned no record/404 in the logged run; this is not evidence that no pharmacogenetic relationship exists anywhere.
+- Existing 4 figures are `fig_stage1_screening.png`, `fig_stage2_aop_network.png`, `fig_bonus_psychiatric.png`, and `fig_bonus_pgx.png`. Their underlying CSVs are available, but no standalone figure-generation script is present for Stage 1/2 graphics, so exact figure regeneration is not yet assured.
+- `chemical_universe.csv` has 376 rows but the concatenation creates repeated suffixed columns (`CID`, `drug_group`, `compound_name`, etc.) due to heterogeneous input schemas. Consumers must use the original `incb_cleaned.csv` and `external_comparators.csv` rather than assume one canonical CID column in that combined file.
+- Existing source code is present, but no dependency lockfile/environment specification and no Git repository are present. Reproducibility is limited by live API drift, missing response snapshots, and absent software-version manifest.
+
+## Phase 1 disposition
+
+No original input or output was modified in this phase. Detailed follow-on tables and numerical checks are written separately under `experiment/audit/`. Unresolved items include independent re-fetch/reconciliation of ChEMBL and STRING at a pinned date, validation of BindingDB measurement parsing against archived raw payloads, and full citation-level AOP KER evidence review.

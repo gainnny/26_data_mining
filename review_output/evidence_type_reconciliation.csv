@@ -1,0 +1,9 @@
+﻿database,evidence_type,problematic_existing_interpretation,corrected_wording,local_result,applied_output
+ChEMBL,약물-표적 실험 활성/결합 관련 근거,STRING과 같은 solid 직접결합으로 합산,"ChEMBL direct drug-target activity로 표기; assay, activity value, species와 record를 따로 검토","2,522 claim rows",검토 figure 02/03; pair evidence table
+STRING,단백질-단백질 기능 연관 네트워크,직접 약물-표적 증거처럼 ChEMBL과 같은 범례로 표현,PPI/network association; 약물-표적 결합 근거 아님,"9,011 claim rows; exact duplicate 2,238 rows 보존",검토 figure 02/03; pair evidence table
+iLINCS,약물 perturbation에 따른 유전자 발현 변화,발현 rows를 직접 결합으로 해석,발현/perturbation association이며 실험 조건·부호에 종속,352 claim rows; 5약물의 signed pair direction은 불충분,검토 figure 02; pair table
+BindingDB,실험 affinity/binding 자료,323 cache 응답을 검증된 target evidence 수로 처리,"cache envelope와 affinity subrecord 구별; ligand CID, target accession, assay 연결 검증 후 사용","323 envelopes, 23 responses에 affinity 33 subrecords; validated core claims 0",cache field audit; unverified affinity rows
+CTD,큐레이션 chemical-gene-disease 연관 및 추론 필드,curated와 inference를 같은 종류로 합산,"curated direct text 33 및 inference-gene 243 구분; therapeutic 20, marker/mechanism 13 구별",276 association rows; Stage1 core CTD claims 0,psychiatric table/audit
+ClinicalTrials.gov,등록된 시험과 설계 정보,"행 수를 독립 시험 수, 효능 또는 인과 근거로 해석","검색행, unique NCT, drug-NCT pair 분리; status가 없으면 진행 중이라 부르지 않음",583 rows; 566 unique NCT; 568 drug-NCT pairs,trial count reconciliation/figure
+ClinPGx,약물유전체 임상 주석 및 가이드라인,개인 genotype/response 또는 전 범위 no-match로 해석,annotation-bearing과 조회 범위 no-match를 분리; 개인 genotype 아님,"11 rows; 7 annotation-bearing, 4 no-match",PGx table/figure
+AOP-Wiki,MIE/KE/KER/AO 구조 및 KER weight-of-evidence,그래프 경로를 약물 독성 인과 증명으로 해석,구조적 연결·evidence-tier 민감도로 표기; 화합물별 causal experiment 아님,"37 events, 40 KERs; AOP 12/13/17/48",AOP sensitivity table/figure

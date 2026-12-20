@@ -1,0 +1,16 @@
+﻿drug,disease_query,CTD_association_rows,CTD_curated_direct_text_rows,CTD_inference_gene_rows,trial_drug_condition_rows,unique_NCT_in_query,phase_values,trial_status,efficacy_interpretation
+Diazepam,Cognitive Impairment/Neurotoxicity,1,0,1,1,1,PHASE4,Not retained in current psychiatric CSV; unavailable here,Registration/association count is not treatment-effect evidence
+Diazepam,Depression/MDD,10,2,8,1,1,PHASE3,Not retained in current psychiatric CSV; unavailable here,Registration/association count is not treatment-effect evidence
+Diazepam,Schizophrenia,10,2,8,3,3,PHASE3|PHASE4,Not retained in current psychiatric CSV; unavailable here,Registration/association count is not treatment-effect evidence
+Phencyclidine (PCP),Cognitive Impairment/Neurotoxicity,4,0,4,0,0,,Not retained in current psychiatric CSV; unavailable here,Registration/association count is not treatment-effect evidence
+Phencyclidine (PCP),Depression/MDD,8,0,8,0,0,,Not retained in current psychiatric CSV; unavailable here,Registration/association count is not treatment-effect evidence
+Phencyclidine (PCP),Schizophrenia,20,4,16,0,0,,Not retained in current psychiatric CSV; unavailable here,Registration/association count is not treatment-effect evidence
+Haloperidol,Cognitive Impairment/Neurotoxicity,11,0,11,6,6,PHASE2|PHASE3|PHASE4,Not retained in current psychiatric CSV; unavailable here,Registration/association count is not treatment-effect evidence
+Haloperidol,Depression/MDD,28,3,25,3,3,PHASE2;PHASE3|PHASE3|PHASE4,Not retained in current psychiatric CSV; unavailable here,Registration/association count is not treatment-effect evidence
+Haloperidol,Schizophrenia,48,7,41,48,48,PHASE1|PHASE1;PHASE2|PHASE2|PHASE2;PHASE3|PHASE3|PHASE4,Not retained in current psychiatric CSV; unavailable here,Registration/association count is not treatment-effect evidence
+Fluoxetine,Cognitive Impairment/Neurotoxicity,9,0,9,3,3,EARLY_PHASE1,Not retained in current psychiatric CSV; unavailable here,Registration/association count is not treatment-effect evidence
+Fluoxetine,Depression/MDD,37,7,30,121,121,EARLY_PHASE1|PHASE1|PHASE1;PHASE2|PHASE2|PHASE2;PHASE3|PHASE3|PHASE4,Not retained in current psychiatric CSV; unavailable here,Registration/association count is not treatment-effect evidence
+Fluoxetine,Schizophrenia,31,1,30,5,5,PHASE3|PHASE4,Not retained in current psychiatric CSV; unavailable here,Registration/association count is not treatment-effect evidence
+Ketamine,Cognitive Impairment/Neurotoxicity,10,1,9,31,31,EARLY_PHASE1|PHASE1|PHASE1;PHASE2|PHASE2|PHASE3|PHASE4,Not retained in current psychiatric CSV; unavailable here,Registration/association count is not treatment-effect evidence
+Ketamine,Depression/MDD,16,4,12,345,345,EARLY_PHASE1|PHASE1|PHASE1;PHASE2|PHASE2|PHASE2;PHASE3|PHASE3|PHASE4,Not retained in current psychiatric CSV; unavailable here,Registration/association count is not treatment-effect evidence
+Ketamine,Schizophrenia,33,2,31,16,16,PHASE1|PHASE1;PHASE2|PHASE2;PHASE3|PHASE3|PHASE4,Not retained in current psychiatric CSV; unavailable here,Registration/association count is not treatment-effect evidence

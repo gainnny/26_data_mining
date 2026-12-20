@@ -1,0 +1,6 @@
+﻿measure,value,unit,detail
+ClinPGx chemical object found,1,objects,PA128406980 PubChem CID 6468
+Canonical ClinPGx chemical record matches,1,records,Canonical record contains the requested aliases and PubChem CID; alias-name search may be exact-match only
+Clinical annotation records returned across alias/object-ID queries,0,records,0 means no matching records in queried ClinPGx API scope
+Guideline annotation records returned across alias/object-ID queries,0,records,0 means no matching records in queried ClinPGx API scope
+Alias/object ID annotation queries with results,0,queries,ClinPGx object exists independently of PGx annotation presence

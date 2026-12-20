@@ -1,0 +1,33 @@
+﻿subject,artifact,observed_value,comparison_value,status,calculation_or_definition,notes
+Claim total,experiment/evidence_claims.csv,11885,11885,MATCH,retained claim rows; not independent experiments,
+ChEMBL,experiment/evidence_claims.csv,2522,2522,MATCH,grouped count by source_database,
+STRING,experiment/evidence_claims.csv,9011,9011,MATCH,grouped count by source_database,
+iLINCS LIB_5,experiment/evidence_claims.csv,352,352,MATCH,grouped count by source_database,
+Fixed panel,review selection/pair tables,5,5,MATCH,five fixed research compounds,
+Unique pairs,experiment/audit/table_pairwise_interaction_detailed.csv,10,10,MATCH,all distinct unordered pair rows,
+Legacy solid shared count,experiment/table_core_interaction.csv,[6],Direct target overlap,SEMANTICALLY MISLEADING,not direct target count,"Detailed table separates direct ChEMBL targets, STRING-associated genes and operational nodes; 6 shared operational nodes for every pair."
+Stage 1 evidence legend,experiment/stage1_screening_summary.md,solid = ChEMBL/BindingDB + UniProt/STRING support,ChEMBL direct activity separate from STRING protein network,SEMANTICALLY MISLEADING,original summary legend merges direct activity and protein-network support,Corrected wording is in stage1_screening_summary_reconciled.md; original preserved.
+Evidence dimensions,experiment/audit/table_interaction_evidence.csv,"['ChEMBL direct target', 'Project operational node', 'STRING network association']",ChEMBL direct target / STRING network association / project operational node,MATCH,evidence_dimension values explicitly grouped,
+Pair direction / Bliss,experiment/audit/table_pairwise_interaction_detailed.csv,['NA: signed directions not harmonized for both compounds'],unknown; not estimable,MATCH,no harmonized signed paired responses or combination dose-response,
+CTD rows,experiment/table_bonus_psychiatric.csv,276,276,MATCH,CTD association claim rows,
+CTD fields,experiment/table_bonus_psychiatric.csv,direct=33; inference=243,33; 243,MATCH,nonblank field counts,
+Trial query rows,experiment/table_bonus_psychiatric.csv,583,583,MATCH,claim type starts ClinicalTrials,
+Unique NCT,experiment/table_bonus_psychiatric.csv,566,566,MATCH,syntactically valid unique NCT,
+Drug-NCT pairs,experiment/table_bonus_psychiatric.csv,568,568,MATCH,distinct drug and NCT pairs,
+ClinPGx,experiment/table_bonus_pgx.csv,annotation-bearing=7; total=11,7; 11,MATCH,nonblank annotation ID rows,
+AOP input rows,data/aop_events.csv; data/aop_kers.csv,37; 40,37; 40,MATCH,retained event/KER rows,
+AOP 12 High KERs,data/aop_kers.csv,2,2,MATCH,exact current weight_of_evidence High count,
+AOP 12 AO341 path,experiment/audit/table_aop_sensitivity_detailed.csv,all=True; high=False,all=True; high=False,MATCH,directed graph reachability only,
+AOP 13 High KERs,data/aop_kers.csv,2,2,MATCH,exact current weight_of_evidence High count,
+AOP 13 AO341 path,experiment/audit/table_aop_sensitivity_detailed.csv,all=True; high=False,all=True; high=False,MATCH,directed graph reachability only,
+AOP 17 High KERs,data/aop_kers.csv,4,4,MATCH,exact current weight_of_evidence High count,
+AOP 17 AO341 path,experiment/audit/table_aop_sensitivity_detailed.csv,all=True; high=False,all=True; high=False,MATCH,directed graph reachability only,
+AOP 48 High KERs,data/aop_kers.csv,2,2,MATCH,exact current weight_of_evidence High count,
+AOP 48 AO341 path,experiment/audit/table_aop_sensitivity_detailed.csv,all=True; high=False,all=True; high=False,MATCH,directed graph reachability only,
+Historical AOP discrepancy,attempt_log.md/current AOP CSV,historical 2/3/4/3; current 2/2/4/2,unresolved,UNRESOLVED,historical input and code unavailable,AOP13 and AOP48 differ by one; values kept separate
+Korean report encoding,report/project_improvement_report.md,Korean body contains ??,UTF-8 review summary created,REPLACEMENT CREATED,new research_summary_ko.md; original unchanged,only recoverable facts from local code/tables/logs used
+Revised pair table,experiment/revised/table_pairwise_evidence_revised.csv,10,10,MATCH,5 fixed drugs yield 10 unordered pairs,"Separate ChEMBL, STRING, iLINCS and operational-node intersections; interaction effect not measured"
+Pair reconciliation,experiment/revised/pairwise_revised_reconciliation.csv,10,10,MATCH,revised pair totals compared to source detailed table,All 10 pair rows reconcile
+BindingDB affinity candidates,experiment/revised/bindingdb_subrecord_review_revised.csv,33 rows; 5 exact structure matches,33 rows; 2 Diazepam rat + 3 Haloperidol human,PARTLY VERIFIED,RDKit canonical structure crosswalk to local chemical universe,All rows lack target accession and assay context; not core validated claims
+Revised Stage1 figure,report/figures/fig_stage1_screening_revised.png,Diazepam rank 3; PCP rank 12 highlighted,Stage1 candidate table,MATCH,Top 10 plus PCP row plotted; 5-drug rationale table separates roles,"PCP shown as NMDAR comparison selection, not top-10 cutoff selection"
+Revised AOP table,experiment/revised/table_aop_sensitivity_revised.csv,High 2/2/4/2; all-tier paths 4/4; High-only 0/4,current AOP inputs and sensitivity calculation,MATCH,High KER counts and directed AO341 reachability,Historical 2/3/4/3 remains separately unresolved
